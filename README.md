@@ -108,7 +108,7 @@ Durante o desenvolvimento deste projeto, foram praticados:
 
 2. Clone o repositório:
    ```bash
-   git clone <PRIVATE_URL>
+   git clone https://github.com/PabloGarcia48/RickAndMortyAPI_GrowdevVesteTech_fase5
    ```
 
 3. Acesse a pasta do projeto:
