@@ -4,6 +4,14 @@ Aplicativo Flutter para explorar personagens da API pública de Rick and Morty, 
 
 ---
 
+Veja abaixo vídeo de demonstração:
+
+<p align="center">
+  <img src="assets/demoRickMorty.gif" alt="Demo App" width="300"/>
+</p>
+
+---
+
 ## 📱 Sobre o Projeto
 
 Este projeto foi adaptado para consumir a API oficial de Rick and Morty:
